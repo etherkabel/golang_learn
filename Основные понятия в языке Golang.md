@@ -1,2 +1,9 @@
-<img style=" width=300px src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.nicepng.com%2Fpng%2Fdetail%2F264-2641184_111-kb-png-golang-logo.png&f=1&nofb=1&ipt=b4157402c7a28cb37eb0a660029eb5608b83ace7a1eebb9dff8a862d9a69f22f&ipo=images"/>
+<center><img width=250px src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.nicepng.com%2Fpng%2Fdetail%2F264-2641184_111-kb-png-golang-logo.png&f=1&nofb=1&ipt=b4157402c7a28cb37eb0a660029eb5608b83ace7a1eebb9dff8a862d9a69f22f&ipo=images"/></center>
+**Go (Golang)** — компилируемый язык программирования от ==Google (2009)==, созданный Робертом Гриземером, Робом Пайком и Кеном Томпсоном.
 
+**Пакет** - это папка с `.go` файлами внутри, которые компилируются вместе
+
+- Все файлы в одной папке = один пакет
+- В начале каждого файла пакета должно быть `packege <имя>`
+- Методы и переменные, начинающиеся со строчной буквы доступны ==только в самом пакете==, а с заглавной - ==доступны вне пакета==
+- импортируется так - `import "/path/to/directory`
