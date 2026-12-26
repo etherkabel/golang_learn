@@ -36,3 +36,44 @@ print("Hello, world")
 <h1>Hello world!</h1>
 <span style="font-size: 100px;">Hello, world!</span>
 <center>Hello gyus</center>
+![Тестовое Изображение|592](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F236047%2Fpexels-photo-236047.jpeg%3Fcs%3Dsrgb%26dl%3Dlandscape-nature-sky-236047.jpg%26fm%3Djpg&f=1&nofb=1&ipt=30040c52bb8f94255ebc88fb500f0d4d2f683e4335ea18b3540832699e6bc7c7&ipo=images)
+
+# Заголовок 1
+## Заголовок 2
+### Заголовок 3
+#### Заголовок 4
+##### Заголовок 5
+###### Заголовок 6
+
+
+Разрыв  
+строки
+Разрыв
+
+``` js
+alert("Hello, world!")
+```
+
+**[Моя почта](mail@mail.com)**
+
+\\ Косая черта
+\ 'Это не код'
+\* Это не курсив \*
+
+> знак \> делает цитату как на дваче ахахахахаха
+>> а это вложенная цитата
+
+1. это
+2. блять
+3. список
+
+- это 
+- Маркированный
+- Список
+
+
+
+| Продукт | Цена      |
+| ------- | --------- |
+| Яйца    | 10 за шт. |
+| Морковь |           |
