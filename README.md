@@ -18,5 +18,5 @@
 
 ## Источники:
 
-1. [METANIT.COM](https://metanit.com)
+1. [METANIT.COM](https://metanit.com/go/tutorial/)
 2. Некоторые правки делал [DeepSeek](https://deepseek.com)
